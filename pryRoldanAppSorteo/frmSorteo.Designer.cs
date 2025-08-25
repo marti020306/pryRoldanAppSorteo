@@ -66,9 +66,9 @@
             // 
             // cmdre
             // 
-            cmdre.Location = new Point(301, 209);
+            cmdre.Location = new Point(301, 202);
             cmdre.Name = "cmdre";
-            cmdre.Size = new Size(75, 23);
+            cmdre.Size = new Size(75, 30);
             cmdre.TabIndex = 3;
             cmdre.Text = "Registrar";
             cmdre.UseVisualStyleBackColor = true;
@@ -79,7 +79,6 @@
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(197, 23);
             textBox1.TabIndex = 4;
-            
             // 
             // txtnombre
             // 
