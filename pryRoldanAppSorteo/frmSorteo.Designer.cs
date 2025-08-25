@@ -79,7 +79,7 @@
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(197, 23);
             textBox1.TabIndex = 4;
-            textBox1.TextChanged += this.textBox1_TextChanged;
+            
             // 
             // txtnombre
             // 
